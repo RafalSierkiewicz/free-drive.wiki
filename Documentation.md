@@ -1,6 +1,6 @@
 # Project documentation
 ## OpenDrive Requirements Specification
-* Use Case Diagram - describes basic usage of the OpenDrive software.
+* [Use Case Diagram](https://www.lucidchart.com/invitations/accept/4754ee67-6241-4708-8bf9-9fb2ff602e52) - describes basic usage of the OpenDrive software.
 * Software Requirements - list of functional and non-functional requirements that must be fulfilled before beta-release.
 ## OpenDrive Software Architecture Specification
 * MockupUI - Mockup of User Interface of the OpenDrive Web Application
