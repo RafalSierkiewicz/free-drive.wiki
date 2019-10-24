@@ -5,7 +5,7 @@
 ## OpenDrive Software Architecture Specification
 * MockupUI - Mockup of User Interface of the OpenDrive Web Application
 * Class Diagram OpenDrive WebApp - structural model of the web application that interacts with end-user.
-* Class Diagram OpenDrive ServerI([Db diagram](https://www.lucidchart.com/documents/view/1a32f9e1-23c5-4950-a67f-20259e16100f)) ([Class diagram] https://www.lucidchart.com/invitations/accept/d2fdc855-1cbe-458c-a979-f4c9a7cb9869)- structural model of the server application that provides features to Web Application.
+* Class Diagram OpenDrive ServerI([Db diagram](https://www.lucidchart.com/documents/view/1a32f9e1-23c5-4950-a67f-20259e16100f)) ([Class diagram] https://www.lucidchart.com/invitations/accept/d2fdc855-1cbe-458c-a979-f4c9a7cb9869))- structural model of the server application that provides features to Web Application.
 * Database Model Diagram - structural model of database that is used by OpenDrive Server to store data related to OpenDrive WebApp features.
 
 ## Toolset used in project:
